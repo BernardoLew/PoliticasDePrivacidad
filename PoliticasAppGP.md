@@ -5,11 +5,11 @@
 
 ## 1. IDENTIFICACIÓN DEL RESPONSABLE
 
-La aplicación móvil App GP es desarrollada y publicada por BERNARDO LEW (en adelante, el “Responsable”).
+La aplicación móvil App GP es desarrollada y publicada por BERNARDO LEW 
 
 Para realizar consultas sobre esta Política de Privacidad o ejercer derechos relacionados con los datos personales, puede comunicarse a:
 
-**Correo electrónico:** [info@bernardolew.com.ar](mailto:info@bernardolew.com.ar)
+info@bernardolew.com.ar
 
 ## 2. DESCRIPCIÓN DEL SERVICIO
 
@@ -91,7 +91,7 @@ Sin embargo, ningún sistema informático ni transmisión por Internet puede gar
 
 De acuerdo con la Ley N.º 25.326, el titular de los datos puede solicitar el acceso, la rectificación, la actualización, la supresión o la confidencialidad de su información, según corresponda.
 
-Para ejercer estos derechos o solicitar la eliminación de su cuenta y de los datos asociados, deberá enviar un correo electrónico a [info@bernardolew.com.ar](mailto:info@bernardolew.com.ar), indicando su identidad y el alcance de la solicitud. Podrá requerirse información adicional para verificar la identidad del solicitante y proteger los datos frente a pedidos no autorizados.
+Para ejercer estos derechos o solicitar la eliminación de su cuenta y de los datos asociados, deberá enviar un correo electrónico a info@bernardolew.com.ar indicando su identidad y el alcance de la solicitud. Podrá requerirse información adicional para verificar la identidad del solicitante y proteger los datos frente a pedidos no autorizados.
 
 La eliminación podrá estar limitada cuando la conservación resulte necesaria para cumplir obligaciones legales, preservar evidencia de operaciones o atender reclamos.
 
